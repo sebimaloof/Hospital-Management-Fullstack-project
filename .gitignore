@@ -1,0 +1,22 @@
+# ===== REACT =====
+React-HM-2/hmapp2/node_modules/
+React-HM-2/hmapp2/build/
+React-HM-2/hmapp2/.env
+React-HM-2/hmapp2/.env.local
+
+# ===== DJANGO =====
+ReactHm-DB/env/
+ReactHm-DB/.env
+ReactHm-DB/reacthmproject/db.sqlite3
+ReactHm-DB/reacthmproject/media/
+ReactHm-DB/reacthmproject/__pycache__/
+ReactHm-DB/reacthmproject/**/__pycache__/
+ReactHm-DB/reacthmproject/*.pyc
+ReactHm-DB/reacthmproject/**/*.pyc
+ReactHm-DB/reacthmproject/staticfiles/
+
+# ===== GENERAL =====
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
